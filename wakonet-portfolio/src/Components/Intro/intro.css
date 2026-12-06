@@ -1,0 +1,299 @@
+
+/* =========================
+   INTRO / HERO SECTION
+========================= */
+
+#intro {
+    height: calc(100vh - 5rem);
+    min-height: 600px;
+    width: 100%;
+    max-width: 80rem;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+    box-sizing: border-box;
+    padding: 0 2rem;
+}
+
+/* Background Image */
+
+.bg {
+    position: absolute;
+    top: -2rem;
+    right: 0;
+    z-index: 0;
+    height: 100%;
+    max-width: 60%;
+    width: auto;
+    object-fit: contain;
+    object-position: right center;
+    pointer-events: none;
+}
+
+/* Text Content */
+
+.introContent {
+    height: 100%;
+    width: 100%;
+    max-width: 48rem;
+    box-sizing: border-box;
+    padding: 2rem 0;
+    font-size: 3rem;
+    font-weight: 700;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+    z-index: 1;
+}
+
+/* Main Heading */
+
+.hello {
+    color: rgb(238, 58, 169);
+    font-size: clamp(1.5rem, 4vw, 3.75rem);
+    font-weight: 800;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+.introText {
+    font-size: clamp(2rem, 5vw, 4rem);
+    line-height: 1.2;
+}
+
+.introName {
+    color: yellow;
+    overflow-wrap: anywhere;
+    font-size: clamp(1rem, 3vw, 2.75rem);
+}
+
+.introtext2 {
+    font-size: clamp(1.25rem, 2.5vw, 2rem);
+    font-style: italic;
+    color: beige;
+}
+
+.introtext3 {
+    font-size: 1rem;
+}
+
+/* Paragraph */
+
+.introPara {
+    max-width: 100%;
+    font-size: clamp(0.95rem, 1.5vw, 1.25rem);
+    font-weight: 400;
+    line-height: 1.7;
+    overflow-wrap: break-word;
+    margin: 1rem 0;
+    font-size:medium;
+}
+
+/* Book Me Button */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: rgb(12, 211, 218);
+    margin: 1rem 0;
+    padding: 0.75rem 1.5rem;
+    border: 2px solid transparent;
+    border-radius: 2rem;
+    color: black;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn:hover {
+    background: transparent;
+    color: rgb(12, 211, 218);
+    border-color: rgb(12, 211, 218);
+}
+
+.btnImg {
+    object-fit: contain;
+    margin: 0 0.25rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    flex-shrink: 0;
+}
+
+/* =========================
+   TABLETS AND SMALL LAPTOPS
+========================= */
+
+@media screen and (max-width: 1024px) {
+    #intro {
+        padding: 0 1.5rem;
+    }
+
+    .bg {
+        right: -2rem;
+        max-width: 55%;
+    }
+
+    .introContent {
+        max-width: 60%;
+    }
+}
+
+/* =========================
+   MOBILE PHONES
+========================= */
+
+@media screen and (max-width: 768px) {
+    #intro {
+        width: 100%;
+        height: auto;
+        min-height: calc(100vh - 5rem);
+        min-height: calc(100svh - 5rem);
+        padding: 3rem 1.25rem 2rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    .introContent {
+        width: 100%;
+        max-width: 35rem;
+        height: auto;
+        padding: 1rem 0;
+        font-size: 2rem;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hello {
+        font-size: clamp(1.25rem, 5vw, 2rem);
+        letter-spacing: 0.03em;
+    }
+
+    .introText {
+        font-size: clamp(2rem, 8vw, 3.5rem);
+    }
+
+    .introtext2 {
+        font-size: clamp(1.25rem, 5vw, 1.75rem);
+    }
+
+    .introText1 {
+        font-size: clamp(1.1rem, 4.5vw, 1.4rem);
+    }
+
+    .introPara {
+        font-size: clamp(0.9rem, 3.5vw, 1.1rem);
+        line-height: 1.6;
+        margin: 1rem 0;
+    }
+
+    .introPara br {
+        display: none;
+    }
+
+    .bg {
+        position: relative;
+        top: auto;
+        right: auto;
+        z-index: 0;
+        display: block;
+        width: min(80%, 22rem);
+        max-width: 100%;
+        height: auto;
+        max-height: 35vh;
+        object-fit: contain;
+        object-position: center;
+        margin: 1rem auto 0;
+    }
+
+    .btn {
+        margin-top: 1.25rem;
+        min-height: 48px;
+        padding: 0.75rem 1.5rem;
+    }
+}
+
+/* =========================
+   SMALL PHONES
+   iPhone SE and similar
+========================= */
+
+@media screen and (max-width: 375px) {
+    #intro {
+        padding: 2rem 1rem;
+    }
+
+    .introContent {
+        padding: 0.5rem 0;
+    }
+
+    .hello {
+        font-size: 1.15rem;
+    }
+
+    .introText {
+        font-size: clamp(1.8rem, 8vw, 2.2rem);
+    }
+
+    .introPara {
+        font-size: 0.9rem;
+    }
+
+    .introText1 {
+        font-size: 1.05rem;
+    }
+
+    .bg {
+        width: 85%;
+        max-height: 30vh;
+    }
+}
+
+/* =========================
+   LANDSCAPE PHONES
+========================= */
+
+@media screen and (max-width: 900px)
+    and (max-height: 500px)
+    and (orientation: landscape) {
+
+    #intro {
+        min-height: 550px;
+        height: auto;
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+
+    .introContent {
+        max-width: 65%;
+        padding: 1rem 0;
+    }
+
+    .bg {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: auto;
+        height: 90%;
+        max-width: 40%;
+        max-height: none;
+    }
+}
+
+/* =========================
+   LARGE DESKTOP SCREENS
+========================= */
+
+@media screen and (min-width: 1440px) {
+    #intro {
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+}

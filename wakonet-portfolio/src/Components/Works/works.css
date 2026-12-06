@@ -1,0 +1,55 @@
+#works {
+    /* 1. Added missing display property so flex centering works */
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    /* 2. Fixed spacing issue inside the calc() function */
+    min-height: calc(100vh - 5rem); 
+    width: 100%; /* Changed from 100vw to prevent unwanted horizontal scrolling */
+    max-width: 60rem;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+/* 3. Fixed casing mismatch to match className="workstitle" in your JSX */
+.workstitle {
+    margin: 1rem 0;
+    font-size: 3rem;
+    font-weight: 300;
+}
+
+.worksDesc {
+    font-weight: 300;
+    font-size: 1rem;
+    line-height: 1.5; /* Added for better text readability */
+    max-width: 45rem; /* Prevents text lines from spanning too wide */
+}
+
+.worksImgs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%; /* Changed from 100vw to keep inside parent constraints */
+    margin-top: 2rem; /* Added spacing between description and images */
+}
+
+.worksImg {
+   object-fit: cover;
+   width: calc(33.33% - 1rem); /* Forces a clean 3-column layout on desktop */
+   min-width: 15rem; /* Ensures responsiveness on smaller mobile screens */
+   height: 20rem;
+   margin: 0.5rem; 
+   border-radius: 0.5rem; /* Optional: adds smooth rounded corners */
+}
+
+.workBtn{
+    margin: 3rem 0;
+    padding: 0.5rem 2.5rem;
+    border: none;
+    background: white;
+    border-radius: 2rem;
+    font-size: 1rem;
+}
